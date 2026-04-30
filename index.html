@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fuel Level Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="fuel-container">
+        <div class="fuel-gauge">
+            <div class="gauge-icon">⛽</div>
+            <h1>Fuel Checker</h1>
+        </div>
+        
+        <p class="label">Enter Fuel Level (0 to 1):</p>
+        <input type="number" id="fuelInput" placeholder="e.g: 0.75" step="0.01" min="0" max="1">
+        
+        <button onclick="fuelChecker()">Check Fuel</button>
+        
+        <div id="message"></div>
+        
+        <div class="fuel-bar">
+            <div id="fuelLevelBar"></div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
